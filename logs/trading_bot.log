@@ -1,0 +1,46 @@
+2026-03-29 23:00:19 | ERROR    | trading_bot | API credentials are required. Provide via --api-key and --api-secret or set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-03-29 23:02:32 | ERROR    | trading_bot | API credentials are required. Provide via --api-key and --api-secret or set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-03-29 23:03:53 | DEBUG    | trading_bot.client | BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-03-29 23:03:53 | INFO     | trading_bot | User request | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop=None
+2026-03-29 23:03:53 | INFO     | trading_bot.orders | Order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=MARKET
+2026-03-29 23:03:53 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-29 23:03:53 | DEBUG    | trading_bot.client | -> POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-29 23:03:54 | DEBUG    | trading_bot.client |  HTTPS 5s | body={"code":-1102,"msg":"Mandatory parameter 'timestamp' was not sent, was empty/null, or malformed."} | status=400
+2026-03-29 23:03:54 | ERROR    | trading_bot.client | Binance API error code=-1102 msg=Mandatory parameter 'timestamp' was not sent, was empty/null, or malformed.
+2026-03-29 23:03:54 | ERROR    | trading_bot.orders | Order placement failed: Binance API Error -1102: Mandatory parameter 'timestamp' was not sent, was empty/null, or malformed.
+2026-03-29 23:03:54 | ERROR    | trading_bot | Order failed: Binance API Error -1102: Mandatory parameter 'timestamp' was not sent, was empty/null, or malformed.
+2026-03-29 23:07:13 | DEBUG    | trading_bot.client | BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-03-29 23:07:13 | INFO     | trading_bot | User request | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop=None
+2026-03-29 23:07:13 | INFO     | trading_bot.orders | Order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=MARKET
+2026-03-29 23:07:13 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-29 23:07:13 | DEBUG    | trading_bot.client | -> POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1774805833272}
+2026-03-29 23:07:14 | DEBUG    | trading_bot.client |  HTTPS 5s | body={"orderId":13007032750,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"lFNVGclDeeN4MHUHlbgpCP","price":"0.00","avgPrice":"0.00","origQty":"0.010","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTim | status=200
+2026-03-29 23:07:14 | INFO     | trading_bot.client | Order accepted: orderId=13007032750 status=NEW
+2026-03-29 23:07:14 | INFO     | trading_bot.orders | Order result  | orderId=13007032750 status=NEW executedQty=0.000 avgPrice=0.00
+2026-03-29 23:07:14 | INFO     | trading_bot | Order completed successfully (orderId=13007032750)
+2026-03-29 23:08:40 | DEBUG    | trading_bot.client | BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-03-29 23:08:40 | INFO     | trading_bot | User request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=46000.0 stop=None
+2026-03-29 23:08:40 | INFO     | trading_bot.orders | Order request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=46000.0
+2026-03-29 23:08:40 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 46000.0, 'timeInForce': 'GTC'}
+2026-03-29 23:08:40 | DEBUG    | trading_bot.client | -> POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 46000.0, 'timeInForce': 'GTC', 'timestamp': 1774805920506}
+2026-03-29 23:08:41 | DEBUG    | trading_bot.client |  HTTPS 5s | body={"code":-4024,"msg":"Limit price can't be lower than 62957.66."} | status=400
+2026-03-29 23:08:41 | ERROR    | trading_bot.client | Binance API error code=-4024 msg=Limit price can't be lower than 62957.66.
+2026-03-29 23:08:41 | ERROR    | trading_bot.orders | Order placement failed: Binance API Error -4024: Limit price can't be lower than 62957.66.
+2026-03-29 23:08:41 | ERROR    | trading_bot | Order failed: Binance API Error -4024: Limit price can't be lower than 62957.66.
+2026-03-29 23:09:29 | DEBUG    | trading_bot.client | BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-03-29 23:09:29 | INFO     | trading_bot | User request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=65000.0 stop=None
+2026-03-29 23:09:29 | INFO     | trading_bot.orders | Order request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=65000.0
+2026-03-29 23:09:29 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC'}
+2026-03-29 23:09:29 | DEBUG    | trading_bot.client | -> POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1774805969786}
+2026-03-29 23:09:30 | DEBUG    | trading_bot.client |  HTTPS 5s | body={"orderId":13007036195,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"oMCRp3VxhxUJvDhcZyb3pF","price":"65000.00","avgPrice":"0.00","origQty":"0.010","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"update | status=200
+2026-03-29 23:09:30 | INFO     | trading_bot.client | Order accepted: orderId=13007036195 status=NEW
+2026-03-29 23:09:30 | INFO     | trading_bot.orders | Order result  | orderId=13007036195 status=NEW executedQty=0.000 avgPrice=0.00
+2026-03-29 23:09:30 | INFO     | trading_bot | Order completed successfully (orderId=13007036195)
+2026-03-29 23:19:52 | DEBUG    | trading_bot.client | BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-03-29 23:20:26 | INFO     | trading_bot.orders | Order request | symbol=ETHUSDT side=SELL type=LIMIT qty=0.01 price=3000.0
+2026-03-29 23:20:26 | INFO     | trading_bot.client | Placing order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 3000.0, 'timeInForce': 'GTC'}
+2026-03-29 23:20:26 | DEBUG    | trading_bot.client | -> POST /fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 3000.0, 'timeInForce': 'GTC', 'timestamp': 1774806626431}
+2026-03-29 23:20:27 | DEBUG    | trading_bot.client |  HTTPS 5s | body={"orderId":8625169004,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"LDQlulKXNlKKYlHwEjHwqs","price":"3000.00","avgPrice":"0.00","origQty":"0.010","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTi | status=200
+2026-03-29 23:20:27 | INFO     | trading_bot.client | Order accepted: orderId=8625169004 status=NEW
+2026-03-29 23:20:27 | INFO     | trading_bot.orders | Order result  | orderId=8625169004 status=NEW executedQty=0.000 avgPrice=0.00
+2026-03-29 23:20:27 | INFO     | trading_bot | Order success: orderId=8625169004 status=NEW
